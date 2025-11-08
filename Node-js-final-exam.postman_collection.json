@@ -1,0 +1,1652 @@
+{
+	"info": {
+		"_postman_id": "2602fc92-56c4-4da3-b281-2ab0f41335a8",
+		"name": "Node-js-final-exam",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "43066538"
+	},
+	"item": [
+		{
+			"name": "registerAdmin",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "username",
+							"value": "john",
+							"type": "text"
+						},
+						{
+							"key": "email",
+							"value": "john@test.in",
+							"type": "text"
+						},
+						{
+							"key": "password",
+							"value": "12345",
+							"type": "text"
+						},
+						{
+							"key": "role",
+							"value": "admin",
+							"type": "text"
+						},
+						{
+							"key": "image",
+							"type": "file",
+							"src": "/C:/Users/touch/Pictures/Screenshots/Screenshot 2025-05-07 052017.png"
+						}
+					]
+				},
+				"url": {
+					"raw": "localhost:8000/api/auth/registerAdmin",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"auth",
+						"registerAdmin"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "registerAdmin",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "username",
+									"value": "john",
+									"type": "text"
+								},
+								{
+									"key": "email",
+									"value": "john@test.in",
+									"type": "text"
+								},
+								{
+									"key": "password",
+									"value": "12345",
+									"type": "text"
+								},
+								{
+									"key": "role",
+									"value": "admin",
+									"type": "text"
+								},
+								{
+									"key": "image",
+									"type": "file",
+									"src": "/C:/Users/touch/Pictures/Screenshots/Screenshot 2025-05-07 052017.png"
+								}
+							]
+						},
+						"url": {
+							"raw": "localhost:8000/api/auth/registerAdmin",
+							"host": [
+								"localhost"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"auth",
+								"registerAdmin"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Content-Length",
+							"value": "49"
+						},
+						{
+							"key": "ETag",
+							"value": "W/\"31-zw/QFUkPc51K0WoaZ/mmqQd9EkM\""
+						},
+						{
+							"key": "Date",
+							"value": "Sat, 08 Nov 2025 11:05:14 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"Admin already exist...\",\n    \"status\": 401\n}"
+				}
+			]
+		},
+		{
+			"name": "loginAdmin",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "email",
+							"value": "jay@test.in",
+							"type": "text"
+						},
+						{
+							"key": "password",
+							"value": "12345",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "localhost:8000/api/auth/loginAdmin",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"auth",
+						"loginAdmin"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "loginAdmin",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "urlencoded",
+							"urlencoded": [
+								{
+									"key": "email",
+									"value": "jay@test.in",
+									"type": "text"
+								},
+								{
+									"key": "password",
+									"value": "12345",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "localhost:8000/api/auth/loginAdmin",
+							"host": [
+								"localhost"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"auth",
+								"loginAdmin"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Content-Length",
+							"value": "211"
+						},
+						{
+							"key": "ETag",
+							"value": "W/\"d3-A+YCw6/skW0rM0et0FWL6VaNczM\""
+						},
+						{
+							"key": "Date",
+							"value": "Sat, 08 Nov 2025 11:03:33 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"Login successfully...\",\n    \"data\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTBmMDg1ZjcwNzRmNzJjZjE1Nzk3MWQiLCJpYXQiOjE3NjI1OTk4MTN9.QkMYmfquN4-M6DIWI_6plGWa_Rga_U-eLLLKrM-kp_U\",\n    \"status\": 200\n}"
+				}
+			]
+		},
+		{
+			"name": "addUser",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTBmMDg1ZjcwNzRmNzJjZjE1Nzk3MWQiLCJpYXQiOjE3NjI1OTk4MTN9.QkMYmfquN4-M6DIWI_6plGWa_Rga_U-eLLLKrM-kp_U",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "username",
+							"value": "d",
+							"type": "text"
+						},
+						{
+							"key": "email",
+							"value": "d@test.in",
+							"type": "text"
+						},
+						{
+							"key": "password",
+							"value": "12345",
+							"type": "text"
+						},
+						{
+							"key": "role",
+							"value": "user",
+							"type": "text"
+						},
+						{
+							"key": "image",
+							"type": "file",
+							"src": "/C:/Users/mitud/Downloads/1759819477066.jpg"
+						}
+					]
+				},
+				"url": {
+					"raw": "localhost:8000/api/user/addUser",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"user",
+						"addUser"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "addUser",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "username",
+									"value": "a",
+									"type": "text"
+								},
+								{
+									"key": "email",
+									"value": "a@test.in",
+									"type": "text"
+								},
+								{
+									"key": "password",
+									"value": "12345",
+									"type": "text"
+								},
+								{
+									"key": "role",
+									"value": "user",
+									"type": "text"
+								},
+								{
+									"key": "image",
+									"type": "file",
+									"src": "/C:/Users/mitud/Downloads/image-removebg-preview (2).png"
+								}
+							]
+						},
+						"url": {
+							"raw": "localhost:8000/api/user/addUser",
+							"host": [
+								"localhost"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"user",
+								"addUser"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Content-Length",
+							"value": "53"
+						},
+						{
+							"key": "ETag",
+							"value": "W/\"35-7eJ/KHnfp68tSqG7Zhujti+znv0\""
+						},
+						{
+							"key": "Date",
+							"value": "Sat, 08 Nov 2025 11:07:39 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"user added successfully...\",\n    \"status\": 200\n}"
+				}
+			]
+		},
+		{
+			"name": "loginUser",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "email",
+							"value": "a@test.in",
+							"type": "text"
+						},
+						{
+							"key": "password",
+							"value": "12345",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "localhost:8000/api/user/loginuser",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"user",
+						"loginuser"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "loginUser",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "urlencoded",
+							"urlencoded": [
+								{
+									"key": "email",
+									"value": "a@test.in",
+									"type": "text"
+								},
+								{
+									"key": "password",
+									"value": "12345",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "localhost:8000/api/user/loginuser",
+							"host": [
+								"localhost"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"user",
+								"loginuser"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Content-Length",
+							"value": "211"
+						},
+						{
+							"key": "ETag",
+							"value": "W/\"d3-mmDOf4KM3nEey7N9b1PLDau2k/4\""
+						},
+						{
+							"key": "Date",
+							"value": "Sat, 08 Nov 2025 11:11:54 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"Login successfully...\",\n    \"status\": 200,\n    \"data\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTBmMjQ3YjZiZjgzMjkxNDQ3NzQzY2IiLCJpYXQiOjE3NjI2MDAzMTR9.VwrF9EQzwxmLrlx40ESTE0Dffzi2hvbLMGQNLXz4ICg\"\n}"
+				}
+			]
+		},
+		{
+			"name": "allUser",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTBmMDg1ZjcwNzRmNzJjZjE1Nzk3MWQiLCJpYXQiOjE3NjI1OTk4MTN9.QkMYmfquN4-M6DIWI_6plGWa_Rga_U-eLLLKrM-kp_U",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "localhost:8000/api/user/allUser",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"user",
+						"allUser"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "allUser",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8000/api/user/allUser",
+							"host": [
+								"localhost"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"user",
+								"allUser"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Content-Length",
+							"value": "944"
+						},
+						{
+							"key": "ETag",
+							"value": "W/\"3b0-oOEVHNN/CKpfvvT9qRhND8HuP4E\""
+						},
+						{
+							"key": "Date",
+							"value": "Sat, 08 Nov 2025 11:13:54 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"All Users fetched...\",\n    \"status\": 200,\n    \"data\": [\n        {\n            \"_id\": \"690f247b6bf83291447743cb\",\n            \"username\": \"a\",\n            \"email\": \"a@test.in\",\n            \"role\": \"user\",\n            \"image\": \"/uploads/image-1762600059404.png\",\n            \"isDelete\": false,\n            \"createdAt\": \"2025-11-08T11:07:39.515Z\",\n            \"updatedAt\": \"2025-11-08T11:07:39.515Z\"\n        },\n        {\n            \"_id\": \"690f24d06bf83291447743d1\",\n            \"username\": \"b\",\n            \"email\": \"b@test.in\",\n            \"role\": \"user\",\n            \"image\": \"/uploads/image-1762600144866.png\",\n            \"isDelete\": false,\n            \"createdAt\": \"2025-11-08T11:09:04.967Z\",\n            \"updatedAt\": \"2025-11-08T11:09:04.967Z\"\n        },\n        {\n            \"_id\": \"690f24e66bf83291447743d5\",\n            \"username\": \"c\",\n            \"email\": \"c@test.in\",\n            \"role\": \"user\",\n            \"image\": \"/uploads/image-1762600166017.png\",\n            \"isDelete\": false,\n            \"createdAt\": \"2025-11-08T11:09:26.112Z\",\n            \"updatedAt\": \"2025-11-08T11:09:26.112Z\"\n        },\n        {\n            \"_id\": \"690f24f66bf83291447743d9\",\n            \"username\": \"d\",\n            \"email\": \"d@test.in\",\n            \"role\": \"user\",\n            \"image\": \"/uploads/image-1762600181185.mp4\",\n            \"isDelete\": false,\n            \"createdAt\": \"2025-11-08T11:09:42.711Z\",\n            \"updatedAt\": \"2025-11-08T11:09:42.711Z\"\n        }\n    ]\n}"
+				}
+			]
+		},
+		{
+			"name": "userProfile",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTBmMDg1ZjcwNzRmNzJjZjE1Nzk3MWQiLCJpYXQiOjE3NjI1OTk4MTN9.QkMYmfquN4-M6DIWI_6plGWa_Rga_U-eLLLKrM-kp_U",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "localhost:8000/api/user/userProfile/690f247b6bf83291447743cb",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"user",
+						"userProfile",
+						"690f247b6bf83291447743cb"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "userProfile",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8000/api/user/userProfile/690f247b6bf83291447743cb",
+							"host": [
+								"localhost"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"user",
+								"userProfile",
+								"690f247b6bf83291447743cb"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Content-Length",
+							"value": "345"
+						},
+						{
+							"key": "ETag",
+							"value": "W/\"159-jgrWkpdFhQ+3jooACCNg7kABPaY\""
+						},
+						{
+							"key": "Date",
+							"value": "Sat, 08 Nov 2025 11:15:08 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"User profile...\",\n    \"status\": 200,\n    \"data\": {\n        \"_id\": \"690f247b6bf83291447743cb\",\n        \"username\": \"a\",\n        \"email\": \"a@test.in\",\n        \"password\": \"$2b$10$9iyfpPxYst6352y7rJXNNOzgKnj.JcaXlRGaNNsN1U4hbfB.lDGqK\",\n        \"role\": \"user\",\n        \"image\": \"/uploads/image-1762600059404.png\",\n        \"isDelete\": false,\n        \"createdAt\": \"2025-11-08T11:07:39.515Z\",\n        \"updatedAt\": \"2025-11-08T11:07:39.515Z\"\n    }\n}"
+				}
+			]
+		},
+		{
+			"name": "deleteUser",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTBmMDg1ZjcwNzRmNzJjZjE1Nzk3MWQiLCJpYXQiOjE3NjI1OTk4MTN9.QkMYmfquN4-M6DIWI_6plGWa_Rga_U-eLLLKrM-kp_U",
+							"type": "string"
+						}
+					]
+				},
+				"method": "DELETE",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "username",
+							"value": "d",
+							"type": "text"
+						},
+						{
+							"key": "email",
+							"value": "d@test.in",
+							"type": "text"
+						},
+						{
+							"key": "password",
+							"value": "12345",
+							"type": "text"
+						},
+						{
+							"key": "role",
+							"value": "user",
+							"type": "text"
+						},
+						{
+							"key": "image",
+							"type": "file",
+							"src": "/C:/Users/mitud/Downloads/real estate reel for post.mp4"
+						}
+					]
+				},
+				"url": {
+					"raw": "localhost:8000/api/user/deleteUser?userId=690f24f66bf83291447743d9",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"user",
+						"deleteUser"
+					],
+					"query": [
+						{
+							"key": "userId",
+							"value": "690f24f66bf83291447743d9"
+						}
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "deleteUser",
+					"originalRequest": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "username",
+									"value": "d",
+									"type": "text"
+								},
+								{
+									"key": "email",
+									"value": "d@test.in",
+									"type": "text"
+								},
+								{
+									"key": "password",
+									"value": "12345",
+									"type": "text"
+								},
+								{
+									"key": "role",
+									"value": "user",
+									"type": "text"
+								},
+								{
+									"key": "image",
+									"type": "file",
+									"src": "/C:/Users/mitud/Downloads/real estate reel for post.mp4"
+								}
+							]
+						},
+						"url": {
+							"raw": "localhost:8000/api/user/deleteUser?userId=690f24f66bf83291447743d9",
+							"host": [
+								"localhost"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"user",
+								"deleteUser"
+							],
+							"query": [
+								{
+									"key": "userId",
+									"value": "690f24f66bf83291447743d9"
+								}
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Content-Length",
+							"value": "55"
+						},
+						{
+							"key": "ETag",
+							"value": "W/\"37-4u+PlOS7JtgggvOcStWZHh7doOU\""
+						},
+						{
+							"key": "Date",
+							"value": "Sat, 08 Nov 2025 11:18:31 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"User deleted successfully...\",\n    \"status\": 200\n}"
+				}
+			]
+		},
+		{
+			"name": "updateUser",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTBmMDg1ZjcwNzRmNzJjZjE1Nzk3MWQiLCJpYXQiOjE3NjI1OTk4MTN9.QkMYmfquN4-M6DIWI_6plGWa_Rga_U-eLLLKrM-kp_U",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "image",
+							"type": "file",
+							"src": "/C:/Users/mitud/Downloads/image-removebg-preview (1).png"
+						},
+						{
+							"key": "username",
+							"value": "c",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "localhost:8000/api/user/updateUser/690f24e66bf83291447743d5",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"user",
+						"updateUser",
+						"690f24e66bf83291447743d5"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "updateUser",
+					"originalRequest": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "image",
+									"type": "file",
+									"src": "/C:/Users/mitud/Downloads/image-removebg-preview (1).png"
+								},
+								{
+									"key": "username",
+									"value": "c",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "localhost:8000/api/user/updateUser/690f24e66bf83291447743d5",
+							"host": [
+								"localhost"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"user",
+								"updateUser",
+								"690f24e66bf83291447743d5"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Content-Length",
+							"value": "358"
+						},
+						{
+							"key": "ETag",
+							"value": "W/\"166-9AQ0JDofA3xShuTno+ciMS06pXw\""
+						},
+						{
+							"key": "Date",
+							"value": "Sat, 08 Nov 2025 11:33:19 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"User updated successfully...\",\n    \"status\": 200,\n    \"data\": {\n        \"_id\": \"690f24e66bf83291447743d5\",\n        \"username\": \"c\",\n        \"email\": \"c@test.in\",\n        \"password\": \"$2b$10$iqjTcbuaJ0aLYnmFDZo8iu/BqVi8RDorw/lTJ3JaFWSoD3ScN9CGi\",\n        \"role\": \"user\",\n        \"image\": \"/uploads/image-1762601599754.png\",\n        \"isDelete\": false,\n        \"createdAt\": \"2025-11-08T11:09:26.112Z\",\n        \"updatedAt\": \"2025-11-08T11:33:19.786Z\"\n    }\n}"
+				}
+			]
+		},
+		{
+			"name": "addRecipe",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTBmMDg1ZjcwNzRmNzJjZjE1Nzk3MWQiLCJpYXQiOjE3NjI1OTk4MTN9.QkMYmfquN4-M6DIWI_6plGWa_Rga_U-eLLLKrM-kp_U",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "title",
+							"value": "xyz",
+							"type": "text"
+						},
+						{
+							"key": "description",
+							"value": "mdiefjh jf bj",
+							"type": "text"
+						},
+						{
+							"key": "ingredients",
+							"value": "lemon",
+							"type": "text"
+						},
+						{
+							"key": "image",
+							"type": "file",
+							"src": "/C:/Users/mitud/Downloads/1759821400842-removebg-preview.png"
+						}
+					]
+				},
+				"url": {
+					"raw": "localhost:8000/api/recipe/addRecipe",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"recipe",
+						"addRecipe"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "addRecipe",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "title",
+									"value": "abc",
+									"type": "text"
+								},
+								{
+									"key": "description",
+									"value": "dgghydrfhb bgfhtgn gv bgthf",
+									"type": "text"
+								},
+								{
+									"key": "ingredients",
+									"value": "water",
+									"type": "text"
+								},
+								{
+									"key": "image",
+									"type": "file",
+									"src": "/C:/Users/mitud/Downloads/UNDERNEATH MY HAT.png"
+								}
+							]
+						},
+						"url": {
+							"raw": "localhost:8000/api/recipe/addRecipe",
+							"host": [
+								"localhost"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"recipe",
+								"addRecipe"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Content-Length",
+							"value": "55"
+						},
+						{
+							"key": "ETag",
+							"value": "W/\"37-IIbNUCeVt7zePnq3BcW3hXyxQck\""
+						},
+						{
+							"key": "Date",
+							"value": "Sat, 08 Nov 2025 11:41:19 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"Recipe added successfully...\",\n    \"status\": 200\n}"
+				}
+			]
+		},
+		{
+			"name": "allRecipe",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTBmMDg1ZjcwNzRmNzJjZjE1Nzk3MWQiLCJpYXQiOjE3NjI2MDI0OTV9.CE14icoao9bUivJ0gqdZGJbUUBBwnxDRvH49OFMCjOI",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "title",
+							"value": "abc",
+							"type": "text"
+						},
+						{
+							"key": "description",
+							"value": "dgghydrfhb bgfhtgn gv bgthf",
+							"type": "text"
+						},
+						{
+							"key": "ingredients",
+							"value": "water",
+							"type": "text"
+						},
+						{
+							"key": "image",
+							"type": "file",
+							"src": "/C:/Users/mitud/Downloads/UNDERNEATH MY HAT.png"
+						}
+					]
+				},
+				"url": {
+					"raw": "localhost:8000/api/recipe/allRecipe",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"recipe",
+						"allRecipe"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "allRecipe",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "title",
+									"value": "abc",
+									"type": "text"
+								},
+								{
+									"key": "description",
+									"value": "dgghydrfhb bgfhtgn gv bgthf",
+									"type": "text"
+								},
+								{
+									"key": "ingredients",
+									"value": "water",
+									"type": "text"
+								},
+								{
+									"key": "image",
+									"type": "file",
+									"src": "/C:/Users/mitud/Downloads/UNDERNEATH MY HAT.png"
+								}
+							]
+						},
+						"url": {
+							"raw": "localhost:8000/api/recipe/allRecipe",
+							"host": [
+								"localhost"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"recipe",
+								"allRecipe"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Content-Length",
+							"value": "288"
+						},
+						{
+							"key": "ETag",
+							"value": "W/\"120-bdMhbCwrlJ+p/CcskECOzkthlCA\""
+						},
+						{
+							"key": "Date",
+							"value": "Sat, 08 Nov 2025 11:52:36 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"All Recipes fetched...\",\n    \"status\": 200,\n    \"data\": [\n        {\n            \"_id\": \"690f2ee3ccd7cb711bc28245\",\n            \"title\": \"abc\",\n            \"description\": \"mkmk\",\n            \"ingredients\": \"water\",\n            \"image\": \"/uploads/image-1762602723147.png\",\n            \"isDelete\": false,\n            \"createdAt\": \"2025-11-08T11:52:03.159Z\",\n            \"updatedAt\": \"2025-11-08T11:52:03.159Z\"\n        }\n    ]\n}"
+				}
+			]
+		},
+		{
+			"name": "singleRecipe",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTBmMDg1ZjcwNzRmNzJjZjE1Nzk3MWQiLCJpYXQiOjE3NjI1OTk4MTN9.QkMYmfquN4-M6DIWI_6plGWa_Rga_U-eLLLKrM-kp_U",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "title",
+							"value": "xyz",
+							"type": "text"
+						},
+						{
+							"key": "description",
+							"value": "mdiefjh jf bj",
+							"type": "text"
+						},
+						{
+							"key": "ingredients",
+							"value": "lemon",
+							"type": "text"
+						},
+						{
+							"key": "image",
+							"type": "file",
+							"src": "/C:/Users/mitud/Downloads/1759821400842-removebg-preview.png"
+						}
+					]
+				},
+				"url": {
+					"raw": "localhost:8000/api/recipe/singleRecipe/690f2ee3ccd7cb711bc28245",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"recipe",
+						"singleRecipe",
+						"690f2ee3ccd7cb711bc28245"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "singleRecipe",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "title",
+									"value": "xyz",
+									"type": "text"
+								},
+								{
+									"key": "description",
+									"value": "mdiefjh jf bj",
+									"type": "text"
+								},
+								{
+									"key": "ingredients",
+									"value": "lemon",
+									"type": "text"
+								},
+								{
+									"key": "image",
+									"type": "file",
+									"src": "/C:/Users/mitud/Downloads/1759821400842-removebg-preview.png"
+								}
+							]
+						},
+						"url": {
+							"raw": "localhost:8000/api/recipe/singleRecipe/690f2ee3ccd7cb711bc28245",
+							"host": [
+								"localhost"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"recipe",
+								"singleRecipe",
+								"690f2ee3ccd7cb711bc28245"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Content-Length",
+							"value": "288"
+						},
+						{
+							"key": "ETag",
+							"value": "W/\"120-1uLW5TRvQJyKNiVrypkk/i+RO64\""
+						},
+						{
+							"key": "Date",
+							"value": "Sat, 08 Nov 2025 11:59:06 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"single recipe fetched...\",\n    \"status\": 200,\n    \"data\": {\n        \"_id\": \"690f2ee3ccd7cb711bc28245\",\n        \"title\": \"abc\",\n        \"description\": \"mkmk\",\n        \"ingredients\": \"water\",\n        \"image\": \"/uploads/image-1762602723147.png\",\n        \"isDelete\": false,\n        \"createdAt\": \"2025-11-08T11:52:03.159Z\",\n        \"updatedAt\": \"2025-11-08T11:52:03.159Z\"\n    }\n}"
+				}
+			]
+		},
+		{
+			"name": "deleteRecipe",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTBmMDg1ZjcwNzRmNzJjZjE1Nzk3MWQiLCJpYXQiOjE3NjI2MDI0OTV9.CE14icoao9bUivJ0gqdZGJbUUBBwnxDRvH49OFMCjOI",
+							"type": "string"
+						}
+					]
+				},
+				"method": "DELETE",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "title",
+							"value": "abc",
+							"type": "text"
+						},
+						{
+							"key": "description",
+							"value": "dgghydrfhb bgfhtgn gv bgthf",
+							"type": "text"
+						},
+						{
+							"key": "ingredients",
+							"value": "water",
+							"type": "text"
+						},
+						{
+							"key": "image",
+							"type": "file",
+							"src": "/C:/Users/mitud/Downloads/UNDERNEATH MY HAT.png"
+						}
+					]
+				},
+				"url": {
+					"raw": "localhost:8000/api/recipe/deleteRecipe?recipeId=690f2f32ccd7cb711bc2824c",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"recipe",
+						"deleteRecipe"
+					],
+					"query": [
+						{
+							"key": "recipeId",
+							"value": "690f2f32ccd7cb711bc2824c"
+						}
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "deleteRecipe",
+					"originalRequest": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "title",
+									"value": "abc",
+									"type": "text"
+								},
+								{
+									"key": "description",
+									"value": "dgghydrfhb bgfhtgn gv bgthf",
+									"type": "text"
+								},
+								{
+									"key": "ingredients",
+									"value": "water",
+									"type": "text"
+								},
+								{
+									"key": "image",
+									"type": "file",
+									"src": "/C:/Users/mitud/Downloads/UNDERNEATH MY HAT.png"
+								}
+							]
+						},
+						"url": {
+							"raw": "localhost:8000/api/recipe/deleteRecipe?recipeId=690f2f32ccd7cb711bc2824c",
+							"host": [
+								"localhost"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"recipe",
+								"deleteRecipe"
+							],
+							"query": [
+								{
+									"key": "recipeId",
+									"value": "690f2f32ccd7cb711bc2824c"
+								}
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Content-Length",
+							"value": "57"
+						},
+						{
+							"key": "ETag",
+							"value": "W/\"39-6GFKXkbdT0OK1m3FVWzdKfRxMP4\""
+						},
+						{
+							"key": "Date",
+							"value": "Sat, 08 Nov 2025 12:04:58 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"Recipe deleted successfully...\",\n    \"status\": 200\n}"
+				}
+			]
+		},
+		{
+			"name": "updateRecipe",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTBmMDg1ZjcwNzRmNzJjZjE1Nzk3MWQiLCJpYXQiOjE3NjI2MDI0OTV9.CE14icoao9bUivJ0gqdZGJbUUBBwnxDRvH49OFMCjOI",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "title",
+							"value": "abc",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "description",
+							"value": "dgghydrfhb bgfhtgn gv bgthf",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "ingredients",
+							"value": "water",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "image",
+							"type": "file",
+							"src": "/C:/Users/mitud/Downloads/juice logo-01.jpg"
+						}
+					]
+				},
+				"url": {
+					"raw": "localhost:8000/api/recipe/updateRecipe/690f2f32ccd7cb711bc2824c",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"recipe",
+						"updateRecipe",
+						"690f2f32ccd7cb711bc2824c"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "updateRecipe",
+					"originalRequest": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "title",
+									"value": "abc",
+									"type": "text",
+									"disabled": true
+								},
+								{
+									"key": "description",
+									"value": "dgghydrfhb bgfhtgn gv bgthf",
+									"type": "text",
+									"disabled": true
+								},
+								{
+									"key": "ingredients",
+									"value": "water",
+									"type": "text",
+									"disabled": true
+								},
+								{
+									"key": "image",
+									"type": "file",
+									"src": "/C:/Users/mitud/Downloads/juice logo-01.jpg"
+								}
+							]
+						},
+						"url": {
+							"raw": "localhost:8000/api/recipe/updateRecipe/690f2f32ccd7cb711bc2824c",
+							"host": [
+								"localhost"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"recipe",
+								"updateRecipe",
+								"690f2f32ccd7cb711bc2824c"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Content-Length",
+							"value": "304"
+						},
+						{
+							"key": "ETag",
+							"value": "W/\"130-2Plt216J0yi7A4TVviQiQgNh858\""
+						},
+						{
+							"key": "Date",
+							"value": "Sat, 08 Nov 2025 12:10:15 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"Recipe updated successfully...\",\n    \"status\": 200,\n    \"data\": {\n        \"_id\": \"690f2f32ccd7cb711bc2824c\",\n        \"title\": \"qwer\",\n        \"description\": \"mdiefjh jf bj\",\n        \"ingredients\": \"lemon\",\n        \"image\": \"/uploads/image-1762603815615.jpg\",\n        \"isDelete\": false,\n        \"createdAt\": \"2025-11-08T11:53:22.141Z\",\n        \"updatedAt\": \"2025-11-08T12:10:15.647Z\"\n    }\n}"
+				}
+			]
+		}
+	]
+}

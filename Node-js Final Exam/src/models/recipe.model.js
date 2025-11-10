@@ -11,11 +11,19 @@ const recipeSchema = mongoose.Schema({
         type: String
     },
     image: {
-        type: String
+        type: String    
+    },
+    comments: [{
+        type: mongoose.Schema.Types.ObjectId,
+        ref: 'comment' 
+    }],
+    user:{
+        type: mongoose.Schema.Types.ObjectId,
+        ref: 'user',
     },
     isDelete:{
-        type:Boolean,
-        default:false
+        type: Boolean,
+        default: false
     }
 }, {
     timestamps: true,

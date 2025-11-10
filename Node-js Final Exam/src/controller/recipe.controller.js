@@ -1,5 +1,4 @@
 const recipeModel = require("../models/recipe.model");
-const bcrypt = require("bcrypt");
 const path = require("path");
 const fs = require("fs");
 
@@ -22,7 +21,10 @@ module.exports.addRecipe = async (req, res) => {
 
 module.exports.allRecipe = async (req, res) => {
     try {
-        let allRecipe = await recipeModel.find({ isDelete: false });
+        let allRecipe = await recipeModel.find({ isDelete: false }).populate({
+            path: 'comments',
+            select: 'comment -_id' 
+        });
         return res.json({ message: "All Recipes fetched...", status: 200, data: allRecipe });
     } catch (error) {
         console.log(error);
@@ -33,7 +35,10 @@ module.exports.allRecipe = async (req, res) => {
 module.exports.singleRecipe = async (req, res) => {
     try {
         let recipeId = req.params.id;
-        let recipe = await recipeModel.findById(recipeId);
+        let recipe = await recipeModel.findById(recipeId).populate({
+            path: 'comments',
+            select: 'comment -_id' 
+        });
         return res.json({ message: "single recipe fetched...", status: 200, data: recipe });
     } catch (error) {
         console.log(error);

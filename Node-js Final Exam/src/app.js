@@ -1,6 +1,6 @@
 const express = require("express");
-
-const port = 8000;
+require('dotenv').config();
+const port = process.env.PORT || 8000;
 
 const app = express();
 
@@ -12,7 +12,7 @@ app.use(express.json());
 app.use("/api", require("./routes/index"));
 
 app.listen(port, (err) => {
-    if (err) {
+    if (err) {  
         console.log(err);
         return false;
     }

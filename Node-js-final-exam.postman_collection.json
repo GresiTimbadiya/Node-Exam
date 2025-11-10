@@ -16,12 +16,12 @@
 					"formdata": [
 						{
 							"key": "username",
-							"value": "john",
+							"value": "d",
 							"type": "text"
 						},
 						{
 							"key": "email",
-							"value": "john@test.in",
+							"value": "d@test.in",
 							"type": "text"
 						},
 						{
@@ -37,7 +37,7 @@
 						{
 							"key": "image",
 							"type": "file",
-							"src": "/C:/Users/touch/Pictures/Screenshots/Screenshot 2025-05-07 052017.png"
+							"src": "/C:/Users/mitud/Downloads/1759821400842.jpg"
 						}
 					]
 				},
@@ -105,7 +105,7 @@
 					},
 					"status": "OK",
 					"code": 200,
-					"_postman_previewlanguage": "",
+					"_postman_previewlanguage": null,
 					"header": [
 						{
 							"key": "X-Powered-By",
@@ -154,7 +154,7 @@
 					"urlencoded": [
 						{
 							"key": "email",
-							"value": "jay@test.in",
+							"value": "john@test.in",
 							"type": "text"
 						},
 						{
@@ -213,7 +213,7 @@
 					},
 					"status": "OK",
 					"code": 200,
-					"_postman_previewlanguage": "",
+					"_postman_previewlanguage": null,
 					"header": [
 						{
 							"key": "X-Powered-By",
@@ -463,7 +463,7 @@
 					},
 					"status": "OK",
 					"code": 200,
-					"_postman_previewlanguage": "",
+					"_postman_previewlanguage": null,
 					"header": [
 						{
 							"key": "X-Powered-By",
@@ -507,7 +507,7 @@
 					"bearer": [
 						{
 							"key": "token",
-							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTBmMDg1ZjcwNzRmNzJjZjE1Nzk3MWQiLCJpYXQiOjE3NjI1OTk4MTN9.QkMYmfquN4-M6DIWI_6plGWa_Rga_U-eLLLKrM-kp_U",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTExNzRjNWE0YjU2ZTYyMmUxYzkyODUiLCJpYXQiOjE3NjI3NTE5OTR9.wPei6kJ4S-025to6b99fK90mQYAoNWj0OGixo4ZY53w",
 							"type": "string"
 						}
 					]
@@ -548,7 +548,7 @@
 					},
 					"status": "OK",
 					"code": 200,
-					"_postman_previewlanguage": "",
+					"_postman_previewlanguage": null,
 					"header": [
 						{
 							"key": "X-Powered-By",
@@ -592,7 +592,7 @@
 					"bearer": [
 						{
 							"key": "token",
-							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTBmMDg1ZjcwNzRmNzJjZjE1Nzk3MWQiLCJpYXQiOjE3NjI1OTk4MTN9.QkMYmfquN4-M6DIWI_6plGWa_Rga_U-eLLLKrM-kp_U",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTExNzRjNWE0YjU2ZTYyMmUxYzkyODUiLCJpYXQiOjE3NjI3NTE5OTR9.wPei6kJ4S-025to6b99fK90mQYAoNWj0OGixo4ZY53w",
 							"type": "string"
 						}
 					]
@@ -600,7 +600,7 @@
 				"method": "GET",
 				"header": [],
 				"url": {
-					"raw": "localhost:8000/api/user/userProfile/690f247b6bf83291447743cb",
+					"raw": "localhost:8000/api/user/userProfile/6911750ca4b56e622e1c928e",
 					"host": [
 						"localhost"
 					],
@@ -609,7 +609,7 @@
 						"api",
 						"user",
 						"userProfile",
-						"690f247b6bf83291447743cb"
+						"6911750ca4b56e622e1c928e"
 					]
 				}
 			},
@@ -635,7 +635,7 @@
 					},
 					"status": "OK",
 					"code": 200,
-					"_postman_previewlanguage": "",
+					"_postman_previewlanguage": null,
 					"header": [
 						{
 							"key": "X-Powered-By",
@@ -679,7 +679,7 @@
 					"bearer": [
 						{
 							"key": "token",
-							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTBmMDg1ZjcwNzRmNzJjZjE1Nzk3MWQiLCJpYXQiOjE3NjI1OTk4MTN9.QkMYmfquN4-M6DIWI_6plGWa_Rga_U-eLLLKrM-kp_U",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTExNzRjNWE0YjU2ZTYyMmUxYzkyODUiLCJpYXQiOjE3NjI3NTE5OTR9.wPei6kJ4S-025to6b99fK90mQYAoNWj0OGixo4ZY53w",
 							"type": "string"
 						}
 					]
@@ -792,7 +792,7 @@
 					},
 					"status": "OK",
 					"code": 200,
-					"_postman_previewlanguage": "",
+					"_postman_previewlanguage": null,
 					"header": [
 						{
 							"key": "X-Powered-By",
@@ -836,7 +836,7 @@
 					"bearer": [
 						{
 							"key": "token",
-							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTBmMDg1ZjcwNzRmNzJjZjE1Nzk3MWQiLCJpYXQiOjE3NjI1OTk4MTN9.QkMYmfquN4-M6DIWI_6plGWa_Rga_U-eLLLKrM-kp_U",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTExNzRjNWE0YjU2ZTYyMmUxYzkyODUiLCJpYXQiOjE3NjI3NTE5OTR9.wPei6kJ4S-025to6b99fK90mQYAoNWj0OGixo4ZY53w",
 							"type": "string"
 						}
 					]
@@ -853,13 +853,13 @@
 						},
 						{
 							"key": "username",
-							"value": "c",
+							"value": "a",
 							"type": "text"
 						}
 					]
 				},
 				"url": {
-					"raw": "localhost:8000/api/user/updateUser/690f24e66bf83291447743d5",
+					"raw": "localhost:8000/api/user/updateUser/6911750ca4b56e622e1c928e",
 					"host": [
 						"localhost"
 					],
@@ -868,7 +868,7 @@
 						"api",
 						"user",
 						"updateUser",
-						"690f24e66bf83291447743d5"
+						"6911750ca4b56e622e1c928e"
 					]
 				}
 			},
@@ -909,7 +909,7 @@
 					},
 					"status": "OK",
 					"code": 200,
-					"_postman_previewlanguage": "",
+					"_postman_previewlanguage": null,
 					"header": [
 						{
 							"key": "X-Powered-By",
@@ -1044,7 +1044,7 @@
 					},
 					"status": "OK",
 					"code": 200,
-					"_postman_previewlanguage": "",
+					"_postman_previewlanguage": null,
 					"header": [
 						{
 							"key": "X-Powered-By",
@@ -1182,7 +1182,7 @@
 					},
 					"status": "OK",
 					"code": 200,
-					"_postman_previewlanguage": "",
+					"_postman_previewlanguage": null,
 					"header": [
 						{
 							"key": "X-Powered-By",
@@ -1229,7 +1229,7 @@
 					"bearer": [
 						{
 							"key": "token",
-							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTBmMDg1ZjcwNzRmNzJjZjE1Nzk3MWQiLCJpYXQiOjE3NjI1OTk4MTN9.QkMYmfquN4-M6DIWI_6plGWa_Rga_U-eLLLKrM-kp_U",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTExNzRjNWE0YjU2ZTYyMmUxYzkyODUiLCJpYXQiOjE3NjI3NTIwOTN9.6Uji5wWw_qUZfEnotyVZNP7nks7KrpzuE-9XeEIGxkU",
 							"type": "string"
 						}
 					]
@@ -1262,7 +1262,7 @@
 					]
 				},
 				"url": {
-					"raw": "localhost:8000/api/recipe/singleRecipe/690f2ee3ccd7cb711bc28245",
+					"raw": "localhost:8000/api/recipe/singleRecipe/69117a04df540fb13e38a533",
 					"host": [
 						"localhost"
 					],
@@ -1271,7 +1271,7 @@
 						"api",
 						"recipe",
 						"singleRecipe",
-						"690f2ee3ccd7cb711bc28245"
+						"69117a04df540fb13e38a533"
 					]
 				}
 			},
@@ -1322,7 +1322,7 @@
 					},
 					"status": "OK",
 					"code": 200,
-					"_postman_previewlanguage": "",
+					"_postman_previewlanguage": null,
 					"header": [
 						{
 							"key": "X-Powered-By",
@@ -1366,7 +1366,7 @@
 					"bearer": [
 						{
 							"key": "token",
-							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTBmMDg1ZjcwNzRmNzJjZjE1Nzk3MWQiLCJpYXQiOjE3NjI2MDI0OTV9.CE14icoao9bUivJ0gqdZGJbUUBBwnxDRvH49OFMCjOI",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTExNzRjNWE0YjU2ZTYyMmUxYzkyODUiLCJpYXQiOjE3NjI3NTIwOTN9.6Uji5wWw_qUZfEnotyVZNP7nks7KrpzuE-9XeEIGxkU",
 							"type": "string"
 						}
 					]
@@ -1469,7 +1469,7 @@
 					},
 					"status": "OK",
 					"code": 200,
-					"_postman_previewlanguage": "",
+					"_postman_previewlanguage": null,
 					"header": [
 						{
 							"key": "X-Powered-By",
@@ -1612,7 +1612,7 @@
 					},
 					"status": "OK",
 					"code": 200,
-					"_postman_previewlanguage": "",
+					"_postman_previewlanguage": null,
 					"header": [
 						{
 							"key": "X-Powered-By",
@@ -1645,6 +1645,115 @@
 					],
 					"cookie": [],
 					"body": "{\n    \"message\": \"Recipe updated successfully...\",\n    \"status\": 200,\n    \"data\": {\n        \"_id\": \"690f2f32ccd7cb711bc2824c\",\n        \"title\": \"qwer\",\n        \"description\": \"mdiefjh jf bj\",\n        \"ingredients\": \"lemon\",\n        \"image\": \"/uploads/image-1762603815615.jpg\",\n        \"isDelete\": false,\n        \"createdAt\": \"2025-11-08T11:53:22.141Z\",\n        \"updatedAt\": \"2025-11-08T12:10:15.647Z\"\n    }\n}"
+				}
+			]
+		},
+		{
+			"name": "addComments",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTExNzUwY2E0YjU2ZTYyMmUxYzkyOGUiLCJpYXQiOjE3NjI3NTIwMTB9.3IzErSLke2IOkwHrfjkbZDlcc53pEiWTANbvqEVERSc",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "comment",
+							"value": "Perfect balance of flavors",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "localhost:8000/api/recipe/recipe/69117baddf540fb13e38a53d/comments",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"recipe",
+						"recipe",
+						"69117baddf540fb13e38a53d",
+						"comments"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "addComments",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "urlencoded",
+							"urlencoded": [
+								{
+									"key": "comment",
+									"value": "Perfect balance of flavors",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "localhost:8000/api/recipe/recipe/69117baddf540fb13e38a53d/comments",
+							"host": [
+								"localhost"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"recipe",
+								"recipe",
+								"69117baddf540fb13e38a53d",
+								"comments"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Content-Length",
+							"value": "92"
+						},
+						{
+							"key": "ETag",
+							"value": "W/\"5c-V117ivvponJxkZxZ+5Pf7YN4Y9Q\""
+						},
+						{
+							"key": "Date",
+							"value": "Mon, 10 Nov 2025 07:45:12 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"Comment added successfully...\",\n    \"data\": \"Perfect balance of flavors\",\n    \"status\": 200\n}"
 				}
 			]
 		}
